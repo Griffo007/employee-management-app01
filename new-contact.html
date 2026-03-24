@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EMS - New Contact</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <div class="dashboard-wrapper">
+        <aside class="sidebar">
+            <div class="user-profile">
+                <div class="avatar"><img src="IMAGES/profile.png" alt="User Avatar"></div>
+                <div class="user-info">
+                    <span class="user-name">griffin kimutai</span>
+                    <span class="status"><i class="fa-solid fa-circle"></i> Online</span>
+                </div>
+            </div>
+            <ul class="nav-links">
+                <li><a href="index.html"><i class="fa-solid fa-house"></i> Home</a></li>
+                <li><a href="new-contact.html" class="active">Add New Contact</a></li>
+                <li><a href="view-contacts.html">View All Contacts</a></li>
+            </ul>
+        </aside>
+
+        <main class="main-content">
+            <div class="content-box">
+                <div class="box-header">
+                    <h3 id="formTitle">Add New Contact</h3>
+                </div>
+                
+                <form id="employeeForm" class="aligned-form">
+                    <input type="hidden" id="editIndex" value="-1">
+
+                    <div class="form-group-row">
+                        <label for="idNumber">ID Number</label>
+                        <input type="text" id="idNumber" required placeholder="Enter Identification Number">
+                    </div>
+
+                    <div class="form-group-row">
+                        <label for="firstName">Firstname</label>
+                        <input type="text" id="firstName" required placeholder="Enter First Name">
+                    </div>
+
+                    <div class="form-group-row">
+                        <label for="lastName">Lastname</label>
+                        <input type="text" id="lastName" required placeholder="Enter Last Name">
+                    </div>
+
+                    <div class="form-group-row">
+                        <label>Gender</label>
+                        <div class="radio-group">
+                            <label><input type="radio" name="gender" value="Male" required> Male</label>
+                            <label><input type="radio" name="gender" value="Female"> Female</label>
+                        </div>
+                    </div>
+
+                    <div class="form-group-row">
+                        <label for="phone">Phone</label>
+                        <input type="tel" id="phone" required placeholder="+2547-- --- ---">
+                    </div>
+
+                    <div class="form-group-row">
+                        <label for="email">Email</label>
+                        <input type="email" id="email" required placeholder="Enter Email">
+                    </div>
+
+                    <div class="form-group-row">
+                        <label for="address">Address</label>
+                        <input type="text" id="address" required placeholder="Enter Address">
+                    </div>
+
+                    <div class="form-group-row">
+                        <label for="dob">Date of Birth</label>
+                        <input type="date" id="dob" required>
+                    </div>
+
+                    <div class="form-group-row">
+                        <label for="position">Position</label>
+                        <select id="position" required>
+                            <option value="">- Select Position if Official -</option>
+                            <option value="Manager">Manager</option>
+                            <option value="Software Engineer">Software Engineer</option>
+                            <option value="System Admin">System Admin</option>
+                            <option value="HR Lead">HR Lead</option>
+                            <option value="Auditor">Auditor</option>
+                        </select>
+                    </div>
+
+                    <div class="form-actions">
+                        <button type="submit" id="submitBtn" class="btn-submit">Save Contact</button>
+                    </div>
+                </form>
+            </div>
+        </main>
+    </div>
+
+    <script src="main.js"></script>
+</body>
+</html>

@@ -1,0 +1,225 @@
+/* Base Resets */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Source Sans Pro', 'Helvetica Neue', Helvetica, Arial, sans-serif;
+}
+
+body {
+    background-color: #ecf0f5; 
+    height: 100vh;
+}
+
+.dashboard-wrapper {
+    display: flex;
+    height: 100vh;
+}
+
+/* --- SIDEBAR MECHANICS --- */
+.sidebar {
+    width: 240px;
+    background-color: #222d32; 
+    color: #b8c7ce;
+    display: flex;
+    flex-direction: column;
+}
+
+.user-profile {
+    display: flex;
+    align-items: center;
+    padding: 15px;
+    background-color: #1a2226;
+}
+
+.avatar img {
+    width: 45px;
+    height: 45px;
+    border-radius: 50%;
+    margin-right: 15px;
+}
+
+.user-info {
+    display: flex;
+    flex-direction: column;
+}
+
+.user-name {
+    color: #ffffff;
+    font-weight: 600;
+    font-size: 0.95rem;
+}
+
+.status {
+    font-size: 0.75rem;
+    color: #b8c7ce;
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+
+.status i {
+    color: #00ff00; 
+    font-size: 0.6rem;
+}
+
+.nav-links {
+    list-style: none;
+    margin-top: 5px;
+}
+
+.nav-links a {
+    display: flex;
+    align-items: center;
+    padding: 15px 20px;
+    color: #b8c7ce;
+    text-decoration: none;
+    font-size: 0.9rem;
+    gap: 10px;
+}
+
+.nav-links a:hover {
+    background-color: #1e282c;
+    color: #ffffff;
+}
+
+.nav-links a.active {
+    background-color: #1e282c;
+    color: #ffffff;
+    border-left: 4px solid #3c8dbc; 
+}
+
+/* --- MAIN WORKSPACE --- */
+.main-content {
+    flex: 1;
+    padding: 15px 25px;
+    overflow-y: auto;
+}
+
+.page-title {
+    font-size: 1.6rem;
+    color: #333;
+    margin-bottom: 20px;
+    font-weight: 400;
+}
+
+.content-box {
+    background: #fff;
+    border-radius: 3px;
+    box-shadow: 0 1px 1px rgba(0,0,0,0.1);
+}
+
+.box-header {
+    padding: 12px 15px;
+    border-bottom: 1px solid #f4f4f4;
+}
+
+.box-header h3 {
+    font-size: 1.1rem;
+    color: #444;
+}
+
+/* --- FORM SPECIFIC STYLING (MATCHING SCREENSHOT) --- */
+.aligned-form {
+    padding: 20px;
+}
+
+.form-group-row {
+    display: flex;
+    align-items: center;
+    margin-bottom: 15px;
+}
+
+.form-group-row label {
+    width: 150px;
+    font-weight: bold;
+    color: #333;
+    font-size: 0.9rem;
+}
+
+.form-group-row input, 
+.form-group-row select {
+    flex: 1;
+    padding: 8px 10px;
+    border: 1px solid #ccc;
+    border-radius: 3px;
+    font-size: 0.9rem;
+    color: #555;
+}
+
+.radio-group {
+    display: flex;
+    gap: 20px;
+}
+
+.radio-group label {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    font-weight: bold;
+    width: auto;
+}
+
+.form-actions {
+    display: flex;
+    justify-content: flex-end;
+    margin-top: 20px;
+}
+
+.btn-submit {
+    background-color: #00a65a;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    cursor: pointer;
+    border-radius: 3px;
+    font-weight: bold;
+}
+
+/* Table Style System */
+.table-responsive {
+    padding: 20px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+table th, table td {
+    padding: 10px;
+    border: 1px solid #f4f4f4;
+    text-align: left;
+    font-size: 0.9rem;
+}
+
+table th {
+    background-color: #f9f9f9;
+    color: #555;
+    font-weight: bold;
+}
+
+.btn-action {
+    border: none;
+    padding: 5px 8px;
+    border-radius: 3px;
+    color: white;
+    cursor: pointer;
+    margin-right: 3px;
+    font-size: 0.8rem;
+}
+
+.btn-action.view { background-color: #00c0ef; }
+.btn-action.edit { background-color: #f39c12; }
+.btn-action.delete { background-color: #dd4b39; }
+
+/* Dashboard Card UI classes (Colors & Watermarks) */
+.stat-cards { display: flex; gap: 15px; flex-wrap: wrap; }
+.card { flex: 1; min-width: 250px; color: white; border-radius: 3px; position: relative; overflow: hidden; }
+.card-body { padding: 15px 20px; height: 110px; }
+.card-number { font-size: 2.5rem; font-weight: bold; }
+.card-label { font-size: 1rem; opacity: 0.9; }
+.card-icon { position: absolute; right: 15px; top: 15px; font-size: 4.5rem; opacity: 0.15; }
+.card-footer { background: rgba(0,0,0,0.1); padding: 8px 15px; font-size: 0.85rem; display: flex; justify-content: center; align-items: center; gap: 5px; cursor: pointer; }
+.bg-cyan { background-color: #00c0ef; }
+.bg-green { background-color: #00a65a; }

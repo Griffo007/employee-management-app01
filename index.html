@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EMS - Dashboard</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <div class="dashboard-wrapper">
+        <aside class="sidebar">
+            <div class="user-profile">
+                <div class="avatar"><img src="IMAGES/profile.png" alt="User Avatar"></div>
+                <div class="user-info">
+                    <span class="user-name">griffin kimutai</span>
+                    <span class="status"><i class="fa-solid fa-circle"></i> Online</span>
+                </div>
+            </div>
+            <ul class="nav-links">
+                <li><a href="index.html" class="active"><i class="fa-solid fa-house"></i> Home</a></li>
+                <li><a href="new-contact.html">Add New Contact</a></li>
+                <li><a href="view-contacts.html">View All Contacts</a></li>
+            </ul>
+        </aside>
+
+        <main class="main-content">
+            <h1 class="page-title">Dashboard</h1>
+
+            <div class="stat-cards">
+                <div class="card bg-cyan">
+                    <div class="card-body">
+                        <div class="card-number" id="positionsCount">0</div>
+                        <div class="card-label">No. of Positions</div>
+                        <i class="fa-solid fa-bars-staggered card-icon"></i>
+                    </div>
+                    <div class="card-footer" onclick="window.location.href='view-contacts.html'">
+                        More info <i class="fa-solid fa-circle-arrow-right"></i>
+                    </div>
+                </div>
+
+                <div class="card bg-green">
+                    <div class="card-body">
+                        <div class="card-number" id="contactsCount">0</div>
+                        <div class="card-label">No. of Contacts</div>
+                        <i class="fa-solid fa-user-tie card-icon"></i>
+                    </div>
+                    <div class="card-footer" onclick="window.location.href='view-contacts.html'">
+                        More info <i class="fa-solid fa-circle-arrow-right"></i>
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <script src="main.js"></script>
+</body>
+</html>
